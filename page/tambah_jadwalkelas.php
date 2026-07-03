@@ -10,7 +10,7 @@ require_once "config/koneksi.php";
                 <h1 class="m-0 text-dark">Jadwal Kelas</h1>
             </div>
         </div>
-    </div>
+    </div> 
 </div>
 
 <?php

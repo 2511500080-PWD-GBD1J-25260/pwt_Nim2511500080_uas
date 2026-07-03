@@ -174,7 +174,15 @@ scratch. This page gets rid of all links and provides the needed markup only.
     <p>Skripsi</p>
   </a>
 </li>
-      
+      <ul class="nav nav-treeview">
+              <li class="nav-item">
+                <a href="index.php?page=jadwal" 
+                   class="nav-link <?= ($_GET['page'] == 'jadwal') ? 'active' : ''; ?>">
+                  <i class="far fa-circle nav-icon"></i>
+                  <p>Jadwal</p>
+                </a>
+              </li>
+
             </ul>
           </li>
           <li class="nav-item">

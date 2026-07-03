@@ -72,14 +72,22 @@ if(isset($_POST['tambah'])){
 
                         <div class="form-group">
                             <label>Semester</label>
-                            <input type="text" name="semester080" value="<?= $edit['semester080']; ?>" 
+                            <select type="text" name="semester080" value="<?= $edit['semester080']; ?>" 
                                 class="form-control">
+                                <option value="">-- Pilih --</option>
+                                <option value="L">semester 2</option>
+                                <option value="P">semester 4</option>
+</select>
                         </div>
 
                         <div class="form-group">
                             <label>Tahun Ajaran</label>
-                            <input type="text" name="thn_ajaran080" value="<?= $edit['thn_ajaran080']; ?>" 
+                            <select type="text" name="thn_ajaran080" value="<?= $edit['thn_ajaran080']; ?>" 
                                 class="form-control">
+                                <option value="">-- Pilih --</option>
+                                <option value="2022/2023">2022/2023</option>
+                                <option value="2023/2024">2023/2024</option>
+                            </select>
                         </div>
                         
                         <div class="card-foote                                                                      r">
